@@ -8,14 +8,14 @@ O objetivo é **aprender JPA de verdade**, entendendo **o porquê das coisas**, 
 
 ## O que você vai encontrar aqui
 
-- JPA puro (sem Spring Boot)
-- EntityManager na prática
-- DAO, Service e separação de responsabilidades
-- JPQL, DTOs, Paginação
-- Relacionamentos JPA
-- Transações e rollback
-- Boas práticas de mercado
-- Código organizado por nível de dificuldade
+	- JPA puro (sem Spring Boot)
+	- EntityManager na prática
+	- DAO, Service e separação de responsabilidades
+	- JPQL, DTOs, Paginação
+	- Relacionamentos JPA
+	- Transações e rollback
+	- Boas práticas de mercado
+	- Código organizado por nível de dificuldade
 
 ---
 
